@@ -1,0 +1,52 @@
+# Python Tutorial Comprehensive - Requirements
+# Python 3.9+ required
+
+# Core Testing Frameworks
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type Checking
+mypy>=1.5.0
+types-requests
+
+# Code Quality
+black>=23.7.0
+flake8>=6.1.0
+pylint>=2.17.0
+isort>=5.12.0
+
+# Popular Libraries (Module 17)
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Async Programming (Module 14)
+aiohttp>=3.8.5
+asyncio
+
+# Data Validation
+pydantic>=2.3.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Web Framework (Capstone Project)
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Database (Capstone Project)
+sqlalchemy>=2.0.0
+alembic>=1.11.0
+
+# Documentation
+sphinx>=7.1.0
+sphinx-rtd-theme>=1.3.0
+
+# Development Tools
+ipython>=8.14.0
+jupyter>=1.0.0
+ipdb>=0.13.13
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
